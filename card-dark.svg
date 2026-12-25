@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="280" viewBox="0 0 760 280" role="img" aria-label="Pranav Valaboju, profile card">
+<rect x=".5" y=".5" width="759" height="279" rx="8" fill="#0d1117" stroke="#30363d"/>
+<rect x="96" y="60" width="29" height="29" fill="#65c9a2"/>
+<rect x="32" y="92" width="29" height="29" fill="#65c9a2"/>
+<rect x="160" y="92" width="29" height="29" fill="#65c9a2"/>
+<rect x="32" y="124" width="29" height="29" fill="#65c9a2"/>
+<rect x="64" y="124" width="29" height="29" fill="#65c9a2"/>
+<rect x="96" y="124" width="29" height="29" fill="#65c9a2"/>
+<rect x="128" y="124" width="29" height="29" fill="#65c9a2"/>
+<rect x="160" y="124" width="29" height="29" fill="#65c9a2"/>
+<rect x="64" y="156" width="29" height="29" fill="#65c9a2"/>
+<rect x="96" y="156" width="29" height="29" fill="#65c9a2"/>
+<rect x="128" y="156" width="29" height="29" fill="#65c9a2"/>
+<rect x="96" y="188" width="29" height="29" fill="#65c9a2"/>
+<g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16">
+<text x="232" y="52" font-weight="700" font-size="20" fill="#e6edf3">Pranav Valaboju</text>
+<line x1="232" y1="68" x2="728" y2="68" stroke="#30363d"/>
+<text x="232" y="98" fill="#65c9a2">degree</text><text x="360" y="98" fill="#e6edf3">B.Tech Computer Science, GITAM, 2026</text>
+<text x="232" y="127" fill="#65c9a2">builds</text><text x="360" y="127" fill="#e6edf3">bots, automation, desktop apps</text>
+<text x="232" y="156" fill="#65c9a2">writes</text><text x="360" y="156" fill="#e6edf3">Python, SQL, JavaScript</text>
+<text x="232" y="185" fill="#65c9a2">runs on</text><text x="360" y="185" fill="#e6edf3">GitHub Actions and Windows</text>
+<text x="232" y="214" fill="#65c9a2">tests with</text><text x="360" y="214" fill="#e6edf3">pytest</text>
+<text x="232" y="243" fill="#65c9a2">live now</text><text x="360" y="243" fill="#e6edf3">agent-scout, every 6 hours</text>
+</g></svg>
