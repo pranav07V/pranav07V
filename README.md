@@ -13,3 +13,6 @@ Most of what I build checks something that is tedious to check by hand.
 
 **An inspection app** (private) replaces a department's paper registers. Records used to arrive in different formats, often with totals that disagreed. Now staff enter them in one place, and the app generates the reports. The department uses it today.<br>
 `JavaScript`
+
+**GitHub Dev Card Generator** (private) turns a GitHub profile into a card you can share. Type a username, and an AI agent reads that person's repos and languages and makes the card. I started it at a GeeksforGeeks and Google workshop.<br>
+`Python` `FastAPI` `Google ADK` `Gemini` `MCP` `Docker`
